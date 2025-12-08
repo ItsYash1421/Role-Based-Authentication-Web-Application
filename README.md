@@ -342,6 +342,4 @@ Built with modern web technologies:
 - Vercel for hosting
 - MongoDB for the database
 
-
-
-
+DONE
